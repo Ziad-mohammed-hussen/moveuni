@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoveUni - تنقّل الطلاب</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <h1>🚗 MoveUni</h1>
+    <nav>
+      <a href="index.html" class="active">الطلاب</a>
+      <a href="drivers.html">السائقين</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="map-card">
+      <div id="map"></div>
+      <div class="map-overlay">📍 موقعي الحالي</div>
+    </section>
+
+    <section class="card drivers-list">
+      <h2>السائقون المتاحون</h2>
+      <ul id="driversUl" class="drivers"></ul>
+    </section>
+  </main>
+
+  <footer>تصميم وتطوير: <strong>Ziad Mohammed Hussen</strong> — 📞 01098744710</footer>
+
+  <div id="driverModal" class="modal hidden">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h3 id="modalName"></h3>
+      <p id="modalPhone"></p>
+      <p id="modalCar"></p>
+      <p id="modalArea"></p>
+      <p id="modalDistance"></p>
+      <a id="callDriver" class="btn-primary" target="_blank">📞 اتصال مباشر</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

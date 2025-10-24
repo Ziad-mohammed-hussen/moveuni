@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تسجيل السائق - MoveUni</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <h1>🚘 تسجيل السائق</h1>
+    <nav>
+      <a href="index.html">الطلاب</a>
+      <a href="drivers.html" class="active">السائقين</a>
+    </nav>
+  </header>
+
+  <main class="form-container">
+    <form id="driverForm" class="form-card">
+      <h2>🚗 أدخل بياناتك</h2>
+      <input type="text" id="name" placeholder="الاسم الكامل" required />
+      <input type="tel" id="phone" placeholder="رقم الجوال" required />
+      <input type="text" id="carNumber" placeholder="رقم السيارة" required />
+      <input type="text" id="area" placeholder="المنطقة داخل الجامعة" required />
+      <button type="submit" class="btn-primary">رفع البيانات</button>
+    </form>
+  </main>
+
+  <footer>تصميم وتطوير: <strong>Ziad Mohammed Hussen</strong> — 📞 01098744710</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
